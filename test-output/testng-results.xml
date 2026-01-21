@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="1" passed="1" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2025-12-18T13:17:21 IST" name="Default suite" finished-at="2025-12-18T13:17:37 IST" duration-ms="16227">
+    <groups>
+    </groups>
+    <test started-at="2025-12-18T13:17:21 IST" name="Default test" finished-at="2025-12-18T13:17:37 IST" duration-ms="16227">
+      <class name="Flipkart.BuyEarbuds">
+        <test-method is-config="true" signature="initialize()[pri:0, instance:Flipkart.BuyEarbuds@40a4337a]" started-at="2025-12-18T13:17:21 IST" name="initialize" finished-at="2025-12-18T13:17:26 IST" duration-ms="4805" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- initialize -->
+        <test-method signature="FistTest()[pri:0, instance:Flipkart.BuyEarbuds@40a4337a]" started-at="2025-12-18T13:17:26 IST" name="FistTest" finished-at="2025-12-18T13:17:37 IST" duration-ms="11304" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- FistTest -->
+      </class> <!-- Flipkart.BuyEarbuds -->
+    </test> <!-- Default test -->
+  </suite> <!-- Default suite -->
+</testng-results>
